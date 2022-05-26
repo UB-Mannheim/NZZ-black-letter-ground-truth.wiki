@@ -2,7 +2,7 @@
 
 ### 2022-05
 
-It was tested on 2021-11-18 with latest [NZZ-black-letter-ground-truth](https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth) and [Kraken](https://github.com/mittagessen/kraken) from GitHub. Prepare the lists of PAGE XML files for training and evaluation first.
+It was tested on 2022-05-25 with latest [NZZ-black-letter-ground-truth](https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth) and [Kraken](https://github.com/mittagessen/kraken) from GitHub. Prepare the lists of PAGE XML files for training and evaluation first.
 
 ```
 python3.9 -m venv venv3.9
@@ -66,3 +66,12 @@ stage 8/∞  ━━━━━━━━━━━━━━━━━━━━━━�
 stage 9/∞  ━━━━━━━━━━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━ 19911/43171 0:36:36 0:31:49 val_accuracy: 0.97305  early_stopping: 0/5 0.97305
 ```
 
+### Training with HTR+ like parameters
+
+According to [Ströbel et al.](https://aclanthology.org/2020.lrec-1.436.pdf) Transkribus HTR+
+uses a neural network specification which can be simulated in kraken with VGSL
+`[256,64,0,1 Cr4,2,8,4,2 Cr4,2,32,1,1 Mp4,2,4,2 Cr3,3,64,1,1 Mp1,2,1,2 S1(1x0)1,3 Lbx256 Do0.5 Lbx256 Do0.5 Lbx256 Do0.5 Cr255,1,85,1,1]`.
+
+```
+time nice ketos train -f page -t list.train -e list.eval -o nzz -d cuda:0 --augment --workers 16 --min-epochs 200 -r 0.0001 -B 1 -w 0 -s '[256,64,0,1 Cr4,2,8,4,2 Cr4,2,32,1,1 Mp4,2,4,2 Cr3,3,64,1,1 Mp1,2,1,2 S1(1x0)1,3 Lbx256 Do0.5 Lbx256 Do0.5 Lbx256 Do0.5 Cr255,1,85,1,1]'
+```
