@@ -63,7 +63,30 @@ stage 5/∞  ━━━━━━━━━━━━━━━━━━━━━━�
 stage 6/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:09:29 val_accuracy: 0.97057  early_stopping: 0/5 0.97057
 stage 7/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:09:41 val_accuracy: 0.97188  early_stopping: 0/5 0.97188
 stage 8/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:08:33 val_accuracy: 0.97305  early_stopping: 0/5 0.97305
-stage 9/∞  ━━━━━━━━━━━━━━━━━━╺━━━━━━━━━━━━━━━━━━━━━ 19911/43171 0:36:36 0:31:49 val_accuracy: 0.97305  early_stopping: 0/5 0.97305
+stage 9/∞  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:09:43 val_accuracy: 0.97373  early_stopping: 0/5 0.97373
+stage 10/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:09:35 val_accuracy: 0.97524  early_stopping: 0/5 0.97524
+stage 11/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:07:47 val_accuracy: 0.97520  early_stopping: 1/5 0.97524
+stage 12/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:09:32 val_accuracy: 0.97518  early_stopping: 2/5 0.97524
+stage 13/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:07:37 val_accuracy: 0.97525  early_stopping: 0/5 0.97525
+stage 14/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:09:20 val_accuracy: 0.97602  early_stopping: 0/5 0.97602
+stage 15/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:07:10 val_accuracy: 0.97416  early_stopping: 1/5 0.97602
+stage 16/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:06:49 val_accuracy: 0.97573  early_stopping: 2/5 0.97602
+stage 17/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:07:22 val_accuracy: 0.97613  early_stopping: 0/5 0.97613
+stage 18/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:07:22 val_accuracy: 0.97536  early_stopping: 1/5 0.97613
+stage 19/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:06:59 val_accuracy: 0.97567  early_stopping: 2/5 0.97613
+stage 20/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:07:23 val_accuracy: 0.97655  early_stopping: 0/5 0.97655
+stage 21/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:06:59 val_accuracy: 0.97681  early_stopping: 0/5 0.97681
+stage 22/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:07:30 val_accuracy: 0.97737  early_stopping: 0/5 0.97737
+stage 23/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:08:34 val_accuracy: 0.97562  early_stopping: 1/5 0.97737
+stage 24/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:07:21 val_accuracy: 0.97597  early_stopping: 2/5 0.97737
+stage 25/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:07:05 val_accuracy: 0.97598  early_stopping: 3/5 0.97737
+stage 26/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:07:25 val_accuracy: 0.97420  early_stopping: 4/5 0.97737
+stage 27/∞ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43171/43171 0:00:00 1:07:12 val_accuracy: 0.97646  early_stopping: 5/5 0.97737
+Moving best model nzz_22.mlmodel (0.977369487285614) to nzz_best.mlmodel
+
+real    1912m46.111s
+user    18336m55.316s
+sys     60814m39.062s
 ```
 
 ### Training with HTR+ like parameters
@@ -74,4 +97,10 @@ uses a neural network specification which can be simulated in kraken with VGSL
 
 ```
 time nice ketos train -f page -t list.train -e list.eval -o nzz -d cuda:0 --augment --workers 16 --min-epochs 200 -r 0.0001 -B 1 -w 0 -s '[256,64,0,1 Cr4,2,8,4,2 Cr4,2,32,1,1 Mp4,2,4,2 Cr3,3,64,1,1 Mp1,2,1,2 S1(1x0)1,3 Lbx256 Do0.5 Lbx256 Do0.5 Lbx256 Do0.5 Cr255,1,85,1,1]'
+```
+
+```
+(venv3.9) stweil@ocr-02:~/src/github/UB-Mannheim/NZZ-black-letter-ground-truth$ time nice ketos train -f page -t list.train -e list.eval -o nzz+ -d cuda:0 --augment --workers 24 --lag 10 -r 0.0001 -B 1 -w 0 -s '[256,64,0,1 Cr4,2,8,4,2 Cr4,2,32,1,1 Mp4,2,4,2 Cr3,3,64,1,1 Mp1,2,1,2 S1(1x0)1,3 Lbx256 Do0.5 Lbx256 Do0.5 Lbx256 Do0.5 Cr255,1,85,1,1]'
+WARNING:root:scikit-learn version 1.1.1 is not supported. Minimum required version: 0.17. Maximum required version: 0.19.2. Disabling scikit-learn conversion API.
+WARNING:root:Torch version 1.11.0+cu113 has not been tested with coremltools. You may run into unexpected errors. Torch 1.10.2 is the most recent version that has been tested.
 ```
