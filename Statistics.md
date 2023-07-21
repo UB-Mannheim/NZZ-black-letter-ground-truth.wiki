@@ -1,6 +1,7 @@
 Overall statistics 2023-07-21 - Version 2.0.0
 -----------------------------
 
+    
     Statistics combined
     
             260395 ASCII Spacing Symbols
@@ -8,7 +9,7 @@ Overall statistics 2023-07-21 - Version 2.0.0
            1682159 ASCII Letters
            1585512 ASCII Lowercase Letters
              96647 ASCII Uppercase Letters
-             66551 Punctuation & Symbols
+             66554 Punctuation & Symbols
            2030335 Total Glyphs
     
 ------------------------------------------------------------
@@ -51,7 +52,7 @@ Overall statistics 2023-07-21 - Version 2.0.0
                             ‎ 18893  {z} LATIN SMALL LETTER Z
                             ‎ 16470  {k} LATIN SMALL LETTER K
                             ‎ 12166  {v} LATIN SMALL LETTER V
-                            ‎ 11203  {⸗} DOUBLE OBLIQUE HYPHEN
+                            ‎ 11206  {⸗} DOUBLE OBLIQUE HYPHEN
                             ‎ 10856  {ü} LATIN SMALL LETTER U WITH DIAERESIS
                             ‎  9281  {p} LATIN SMALL LETTER P
                             ‎  9015  {S} LATIN CAPITAL LETTER S
@@ -85,12 +86,12 @@ Overall statistics 2023-07-21 - Version 2.0.0
                             ‎  1893  {j} LATIN SMALL LETTER J
                             ‎  1871  {5} DIGIT FIVE
                             ‎  1671  {J} LATIN CAPITAL LETTER J
-                            ‎  1535  {“} LEFT DOUBLE QUOTATION MARK
+                            ‎  1545  {“} LEFT DOUBLE QUOTATION MARK
                             ‎  1534  {8} DIGIT EIGHT
                             ‎  1453  {O} LATIN CAPITAL LETTER O
                             ‎  1444  {y} LATIN SMALL LETTER Y
                             ‎  1406  {3} DIGIT THREE
-                            ‎  1352  {—} EM DASH
+                            ‎  1353  {—} EM DASH
                             ‎  1310  {:} COLON
                             ‎  1282  {4} DIGIT FOUR
                             ‎  1276  {6} DIGIT SIX
@@ -106,7 +107,7 @@ Overall statistics 2023-07-21 - Version 2.0.0
                             ‎   319  {'} APOSTROPHE
                             ‎   237  {q} LATIN SMALL LETTER Q
                             ‎   167  {é} LATIN SMALL LETTER E WITH ACUTE
-                            ‎    97  {-} HYPHEN-MINUS
+                            ‎    98  {-} HYPHEN-MINUS
                             ‎    91  {Q} LATIN CAPITAL LETTER Q
                             ‎    82  {ꝛ} LATIN SMALL LETTER R ROTUNDA
                             ‎    68  {*} ASTERISK
@@ -121,7 +122,6 @@ Overall statistics 2023-07-21 - Version 2.0.0
                             ‎    21  {è} LATIN SMALL LETTER E WITH GRAVE
                             ‎    20  {%} PERCENT SIGN
                             ‎    10  {=} EQUALS SIGN
-                            ‎     8  {”} RIGHT DOUBLE QUOTATION MARK
                             ‎     7  {♂} MALE SIGN
                             ‎     7  {□} WHITE SQUARE
                             ‎     7  {ë} LATIN SMALL LETTER E WITH DIAERESIS
@@ -131,24 +131,22 @@ Overall statistics 2023-07-21 - Version 2.0.0
                             ‎     6  {Δ} GREEK CAPITAL LETTER DELTA
                             ‎     6  {ç} LATIN SMALL LETTER C WITH CEDILLA
                             ‎     6  {>} GREATER-THAN SIGN
-                            ‎     6  {″} DOUBLE PRIME
                             ‎     6  {‧} HYPHENATION POINT
                             ‎     4  {ô} LATIN SMALL LETTER O WITH CIRCUMFLEX
                             ‎     4  {[} LEFT SQUARE BRACKET
                             ‎     4  {ó} LATIN SMALL LETTER O WITH ACUTE
                             ‎     4  {∢} SPHERICAL ANGLE
                             ‎     4  {°} DEGREE SIGN
+                            ‎     4  {″} DOUBLE PRIME
                             ‎     3  {]} RIGHT SQUARE BRACKET
                             ‎     3  {ù} LATIN SMALL LETTER U WITH GRAVE
                             ‎     3  {ê} LATIN SMALL LETTER E WITH CIRCUMFLEX
-                            ‎     3  {¬} NOT SIGN
                             ‎     3  {⅔} VULGAR FRACTION TWO THIRDS
                             ‎     3  {†} DAGGER
                             ‎     3  {»} RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK
                             ‎     3  {«} LEFT-POINTING DOUBLE ANGLE QUOTATION MARK
                             ‎     3  {¼} VULGAR FRACTION ONE QUARTER
                             ‎     3  {♀} FEMALE SIGN
-                            ‎     2  {–} EN DASH
                             ‎     2  {⅓} VULGAR FRACTION ONE THIRD
                             ‎     2  {ˢ} MODIFIER LETTER SMALL S
                             ‎     2  {¾} VULGAR FRACTION THREE QUARTERS
@@ -193,3 +191,5 @@ Overall statistics 2023-07-21 - Version 2.0.0
                             ‎   982  {uͤ} LATIN SMALL LETTER U - COMBINING LATIN SMALL LETTER E
                             ‎   433  {oͤ} LATIN SMALL LETTER O - COMBINING LATIN SMALL LETTER E
                             ‎   876  {aͤ} LATIN SMALL LETTER A - COMBINING LATIN SMALL LETTER E
+    
+------------------------------------------------------------
