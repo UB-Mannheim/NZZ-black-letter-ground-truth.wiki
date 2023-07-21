@@ -1,5 +1,3 @@
-Welcome to the NZZ-black-letter-ground-truth wiki!
+# Welcome to the NZZ Black Letter GT wiki!
 
-The original dataset (without [fixes from UB Mannheim](https://github.com/UB-Mannheim/NZZ-black-letter-ground-truth/tree/gt-fixes)) was used to train a [Transkribus HTR+ model](https://readcoop.eu/model/german-fraktur-18th-20th-century/) which claims to achieve a CER on the validation set of 0.45 %. A test with that Transkribus model on the page from 1780 which is part of the validation set shows much more errors.
-
-* [[Training with Kraken]]
+This wiki records information about the revision of [NZZ Black Letter Ground Truth](https://github.com/impresso/NZZ-black-letter-ground-truth) done by the Mannheim University Library. The wiki also contains information on training with the revised ground truth.
