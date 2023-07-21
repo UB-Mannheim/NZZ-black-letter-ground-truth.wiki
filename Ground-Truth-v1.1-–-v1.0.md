@@ -1,4 +1,4 @@
-# About Version 1.1 – 1.0
+# About
 The original [NZZ Black Letter Ground Truth](https://github.com/impresso/NZZ-black-letter-ground-truth) was published in 2019 by Phillip Ströbel and Simon Clematide under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.en). See sections below for a detailed description of the ground truth production, transcription guidelines and known issues of version 1.0.
 
 For version 1.1 [Mannheim University Library](https://github.com/UB-Mannheim) fixed several typos.
